@@ -1,15 +1,16 @@
 field,display_name,browse_link,external_link,dc_map,schema_map
 title,Title,,,DCTERMS.title,headline
-creator,Creator,,,DCTERMS.creator,creator
-date,Date Created,,,DCTERMS.date,dateCreated
-description,Description,,,DCTERMS.description,description
-subject,Subjects,true,,DCTERMS.subject,keywords
-location,Location,,,DCTERMS.coverage,contentLocation
-latitude,Latitude,,,,
-longitude,Longitude,,,,
-source,Source,,,,
-identifier,Source Identifier,,,,
-type,Type,,,DCTERMS.type,
-format,Format,,,,encodingFormat
-language,Language,,,DCTERMS.language,
-rightsstatement,,,,DCTERMS.rights,license
+contributor,Contributor,true,,DCTERMS.contributor,contributor
+date,Date,,,DCTERMS.created,dateCreated
+description,Abstract,,,DCTERMS.abstract,description
+subject,Subject,true,,DCTERMS.subject,keywords
+headings,Subject Headings,true,,DCTERMS.subject,about
+medium,Medium,true,,DCTERMS.medium,artMedium
+genre,Type / Genre,true,,DCTERMS.type,genre
+phys_format,Format,,,DCTERMS.format,encodingFormat
+language,Language,true,,DCTERMS.language,inLanguage
+location,Location,true,,DCTERMS.spatial,contentLocation
+source_collection,Source Collection,true,,DCTERMS.isPartOf,isPartOf
+rights,Rights,,,DCTERMS.rights,license
+source,Resource URL,,true,DCTERMS.source,url
+objectid,Digital Identifier,,,DCTERMS.identifier,identifier
